@@ -1,0 +1,8 @@
+ENTRE AMIGOS — Gastos compartidos
+
+Para usar en computadora: abrir index.html en el navegador.
+Para instalar en iPhone o Android: publicar los archivos de esta carpeta juntos en un sitio HTTPS (por ejemplo, GitHub Pages). En iPhone, abrir la URL publicada en Safari, tocar Compartir y Agregar a inicio. En Android, abrir en Chrome y usar Agregar a pantalla principal o Instalar aplicación.
+
+La agenda, reunión e historial se guardan en el almacenamiento local del navegador; no se sincronizan entre dispositivos. Exportá una copia de seguridad desde Historial. Este paquete inicia sin nombres ni gastos de ejemplo, para evitar publicar datos privados.
+
+WhatsApp: seleccionar el destinatario o grupo al abrir el mensaje. Compartir imagen utiliza el menú de compartir del dispositivo si es compatible, o guarda un PNG.
